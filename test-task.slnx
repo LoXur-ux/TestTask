@@ -1,3 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="ReadME.md" />
+  </Folder>
   <Project Path="task/task.csproj" />
+  <Project Path="TestTask.Application/TestTask.Application.csproj" Id="a88961e9-8559-43ee-ac38-97c4088b4814" />
+  <Project Path="TestTask.Domain/TestTask.Domain.csproj" Id="d5bc7041-3216-4d93-b9af-5565a62616f4" />
+  <Project Path="TestTask.Infrastructure/TestTask.Infrastructure.csproj" Id="ee717f01-7df3-4798-b581-12ae27f53bb8" />
 </Solution>

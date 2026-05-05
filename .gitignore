@@ -1,1 +1,9 @@
-/.DS_Store
+﻿/.DS_Store
+
+# IDE
+.vs/
+.vscode/
+
+# Build objects
+bin/
+obj/
