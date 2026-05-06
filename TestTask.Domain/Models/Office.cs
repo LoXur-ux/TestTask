@@ -18,7 +18,7 @@ public class Office
     /// <summary>
     /// Код города.
     /// </summary>
-    public int CityCode { get; set; }
+    public int? CityCode { get; set; }
 
     /// <summary>
     /// Уникальный идентификатор.
@@ -63,7 +63,7 @@ public class Office
     /// <summary>
     /// Помещение.
     /// </summary>
-    public int? AddressApartment { get; set; }
+    public string? AddressApartment { get; set; }
 
     /// <summary>
     /// Время работы.
@@ -73,7 +73,10 @@ public class Office
     /// <summary>
     /// Телефоны.
     /// </summary>
-    public List<Phone> Phones { get; set; }
+    public virtual List<Phone> Phones { get; set; }
+
+    public int CityId { get; set; }
+    public virtual City City { get; set; }
 
     public Office() { }
 }

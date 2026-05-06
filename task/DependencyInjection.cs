@@ -1,4 +1,5 @@
-﻿using TestTask.Application;
+﻿using task.Middlewares;
+using TestTask.Application;
 using TestTask.Infrastructure;
 
 namespace task;
@@ -9,6 +10,8 @@ public static class DependencyInjection
     {
         services.RegisterInfrastructure(configuration);
         services.RegisterApplication();
+
+        services.AddScoped<RequestLoggerMiddleware>();
 
         return services;
     }

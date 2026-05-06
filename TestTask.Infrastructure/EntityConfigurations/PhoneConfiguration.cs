@@ -13,8 +13,7 @@ internal class PhoneConfiguration : IEntityTypeConfiguration<Phone>
     {
         builder.HasKey(p => p.Id);
 
-        builder.HasIndex(p => p.PhoneNumber)
-            .IsUnique();
+        builder.HasIndex(p => p.PhoneNumber);
         builder.Property(p => p.PhoneNumber)
             .HasMaxLength(18)
             .IsRequired();

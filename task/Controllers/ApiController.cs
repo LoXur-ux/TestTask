@@ -1,17 +1,16 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 
 namespace task.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api")]
     [ApiController]
     public class ApiController : ControllerBase
     {
         
-        [HttpGet]
+        [HttpGet("ping")]
         public async Task<IActionResult> Test()
         {
-            
-            return Ok();
+            return Ok("pong");
         }
     }
 }

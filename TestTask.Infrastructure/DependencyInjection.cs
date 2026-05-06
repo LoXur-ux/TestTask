@@ -4,6 +4,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using System.Reflection;
 using TestTask.Domain.Interfaces;
+using TestTask.Infrastructure.Repositories;
 
 namespace TestTask.Infrastructure;
 
@@ -23,8 +24,8 @@ public static class DependencyInjection
                 configuration.GetConnectionString("psql"),
                 npgsqlOptions =>
                 {
-                    npgsqlOptions.MigrationsAssembly(Assembly.GetExecutingAssembly());
-                    npgsqlOptions.EnableRetryOnFailure(5, TimeSpan.FromSeconds(10), null);
+                    //npgsqlOptions.MigrationsAssembly(Assembly.GetExecutingAssembly());
+                    //npgsqlOptions.EnableRetryOnFailure(5, TimeSpan.FromSeconds(10), null);
                 });
 
 #if DEBUG
@@ -35,6 +36,7 @@ public static class DependencyInjection
         });
 
         services.AddScoped<ITestTaskDbContext, TestTaskDbContext>();
+        services.AddScoped<IOfficeRepository, OfficeRepository>();
 
         return services;
     }
